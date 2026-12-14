@@ -1,0 +1,110 @@
+Restaurant Order Management System
+Project Description
+The Restaurant Order Management System is a Java console-based application that manages customer food orders using a Circular Queue data structure.
+
+The program allows users to enter restaurant orders, display order information, search for orders, and manage pending orders using the FIFO (First In, First Out) principle.
+
+Technologies Used
+Java
+Scanner Class
+Circular Queue Data Structure
+Object-Oriented Programming (OOP)
+Main Features
+Add Orders
+Allows users to enter customer orders.
+Each order contains an Order ID, Username, Food Name, and Price.
+The queue has a maximum capacity of 10 orders.
+Display All Orders
+Displays all pending restaurant orders.
+Shows Order ID, Username, Food Name, and Price.
+Display First Order
+Displays the first order in the queue.
+Display Last Order
+Displays the last order in the queue.
+Count Orders
+Displays the total number of pending orders.
+Search Order by ID
+Allows users to search for a specific order using its Order ID.
+Displays the order details if found.
+Process First Order
+Processes and removes the first order from the queue.
+Follows the FIFO (First In, First Out) principle.
+Classes Used
+1. Order Class
+Stores restaurant order information:
+
+orderId
+username
+foodName
+price
+2. CircularQueue Class
+Manages restaurant orders using a circular queue.
+
+It contains methods for:
+
+Adding orders.
+Displaying all orders.
+Displaying the first order.
+Displaying the last order.
+Counting orders.
+Searching orders by ID.
+Processing the first order.
+3. Main Method
+The main method:
+
+Creates a Scanner object.
+Creates a Circular Queue with a capacity of 10.
+Asks the user how many orders they want to enter.
+Collects customer order information.
+Displays and searches for orders.
+Data Structure Used
+Circular Queue (FIFO)
+
+The project uses a Circular Queue, where the first order added is the first order to be processed.
+
+front: Points to the first order.
+rear: Points to the last order.
+size: Tracks the number of pending orders.
+capacity: Defines the maximum queue size.
+How to Run the Program
+Open the project in IntelliJ IDEA, Eclipse, or NetBeans.
+Create a Java class named assigment inside the ch3stack package.
+Copy and paste the Java source code.
+Compile and run the program.
+Follow the instructions displayed in the console.
+Example Output
+
+ RESTAURANT ORDER MANAGEMENT
+
+How many orders do you want to enter? 2
+
+Enter Order 1
+Order ID: 101
+Username: Ahmed
+Food Name: Pizza
+Price: 12.50
+
+Enter Order 2
+Order ID: 102
+Username: Ali
+Food Name: Burger
+Price: 8.00
+
+========== ALL ORDERS ==========
+
+Order ID     Username        Food            Price
+101          Ahmed           Pizza           $12.50
+102          Ali             Burger          $8.00
+
+FIRST ORDER:
+101          Ahmed           Pizza           $12.50
+
+LAST ORDER:
+102          Ali             Burger          $8.00
+
+Total pending orders: 2
+
+Enter Order ID to search: 101
+
+ORDER FOUND:
+101          Ahmed           Pizza           $12.50
